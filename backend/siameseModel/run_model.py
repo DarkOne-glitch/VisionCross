@@ -4,7 +4,7 @@ from insightface.app import FaceAnalysis
 MODEL_ROOT = Path(__file__).resolve().parents[1] / ".insightface"
 
 app = FaceAnalysis(
-    name='buffalo_m',
+    name='buffalo_sc',
     root=str(MODEL_ROOT),
     allowed_modules=['detection', 'recognition'],
     providers=['CPUExecutionProvider']
