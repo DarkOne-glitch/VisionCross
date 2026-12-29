@@ -18,16 +18,11 @@ typing-inspection==0.4.4
 typing_extensions==4.16.0
 email-validator==2.3.0
 idna==3.18
+
 insightface==2.1
-onnxruntime-gpu==1.31.0
+onnxruntime==1.32.0
 onnx==1.23.2
-nvidia-cublas==13.8.0.4
-nvidia-cuda-nvrtc==13.4.92
-nvidia-cuda-runtime==13.4.92
-nvidia-cudnn-cu13==9.27.0.42
-nvidia-cufft==12.4.0.43
-nvidia-curand==10.4.4.72
-nvidia-nvjitlink==13.4.92
+
 opencv-python==5.0.0.93
 pillow==12.3.0
 scikit-image==0.26.0
@@ -47,4 +42,5 @@ protobuf==7.36.2
 packaging==26.3
 setuptools==78.1.0
 colorama==0.4.6
+
 gunicorn
