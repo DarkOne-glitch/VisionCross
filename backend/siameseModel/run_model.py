@@ -1,7 +1,11 @@
+from pathlib import Path
 from insightface.app import FaceAnalysis
+
+MODEL_ROOT = Path(__file__).resolve().parent / ".insightface"
 
 face_app = FaceAnalysis(
     name='buffalo_m',
+    root=str(MODEL_ROOT),
     allowed_modules=['detection', 'recognition'],
     providers=['CPUExecutionProvider']
 )
