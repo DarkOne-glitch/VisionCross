@@ -1,7 +1,7 @@
 from pathlib import Path
 from insightface.app import FaceAnalysis
 
-MODEL_ROOT = Path(__file__).resolve().parent / ".insightface"
+MODEL_ROOT = Path(__file__).resolve().parents[1] / ".insightface"
 
 face_app = FaceAnalysis(
     name='buffalo_m',
