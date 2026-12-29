@@ -47,3 +47,4 @@ protobuf==7.36.2
 packaging==26.3
 setuptools==78.1.0
 colorama==0.4.6
+gunicorn
