@@ -1,13 +1,16 @@
 from insightface.app import FaceAnalysis
 
 face_app = FaceAnalysis(
-    name='buffalo_l',
+    name='buffalo_m',
     allowed_modules=['detection', 'recognition'],
     providers=['CPUExecutionProvider']
 )
 
-face_app.prepare(ctx_id=-1, det_size=(320, 320))
+face_app.prepare(
+    ctx_id=-1,
+    det_size=(320, 320)
+)
 
 print("Models loaded successfully!")
-print(f"Detection model : {face_app.models['detection'].__class__.__name__}")
+print(f"Detection model: {face_app.models['detection'].__class__.__name__}")
 print(f"Recognition model: {face_app.models['recognition'].__class__.__name__}")
